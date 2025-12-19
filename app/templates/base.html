@@ -5,6 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Flask App{% endblock %}</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .main-content {
+            flex: 1 0 auto;
+        }
+        .footer {
+            flex-shrink: 0;
+        }
+    </style>
     {% block head %}{% endblock %}
 </head>
 <body>
@@ -37,7 +55,7 @@
     
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Flask App. All rights reserved.</p>
+            <p>&copy; 2025 Flask App. All rights reserved.</p>
         </div>
     </footer>
     
@@ -45,4 +63,3 @@
     {% block scripts %}{% endblock %}
 </body>
 </html>
-

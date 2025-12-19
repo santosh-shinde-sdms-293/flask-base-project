@@ -56,7 +56,12 @@ def create_app(config_name='development'):
 def register_blueprints(app):
     """Register all blueprints with the application"""
     from app.apis import api_bp
+    from app.routes import main_bp
     
+    # Register main blueprint (no prefix for root routes)
+    app.register_blueprint(main_bp)
+    
+    # Register API blueprint with /api prefix
     app.register_blueprint(api_bp, url_prefix='/api')
 
 

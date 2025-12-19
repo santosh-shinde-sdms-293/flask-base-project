@@ -40,7 +40,14 @@ def register_error_handlers(app):
     @app.errorhandler(404)
     def handle_not_found(e):
         """Handle 404 errors"""
-        return ResponseService.not_found_404(message='Resource not found')
+        from flask import request, render_template
+        
+        # Return JSON for API routes, HTML for others
+        if request.path.startswith('/api'):
+            return ResponseService.not_found_404(message='Resource not found')
+        else:
+            # Return HTML 404 page for non-API routes
+            return render_template('errors/404.html'), 404
     
     @app.errorhandler(500)
     def handle_internal_error(e):
