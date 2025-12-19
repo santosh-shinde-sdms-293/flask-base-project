@@ -7,29 +7,29 @@ A scalable, enterprise-level Flask application structure with proper separation 
 ```
 flask_base_project/
 ├── app/                          # Main application package
-│   ├── __init__.py              # Application factory
+│   ├── __init__.py               # Application factory
 │   ├── apis/                     # API endpoints
 │   │   ├── __init__.py
-│   │   ├── auth_api.py          # Authentication API
-│   │   ├── user_api.py          # User API
-│   │   └── product_api.py       # Product API
+│   │   ├── auth_api.py           # Authentication API
+│   │   ├── user_api.py           # User API
+│   │   └── product_api.py        # Product API
 │   ├── models/                   # Database models
 │   │   ├── __init__.py
-│   │   ├── user_model.py        # User model
-│   │   └── product_model.py     # Product model
+│   │   ├── user_model.py         # User model
+│   │   └── product_model.py      # Product model
 │   ├── services/                 # Business logic layer
 │   │   ├── __init__.py
-│   │   ├── auth_service.py      # Authentication service
-│   │   ├── user_service.py      # User service
-│   │   └── product_service.py   # Product service
+│   │   ├── auth_service.py       # Authentication service
+│   │   ├── user_service.py       # User service
+│   │   └── product_service.py    # Product service
 │   ├── common/                   # Common utilities
 │   │   ├── __init__.py
-│   │   ├── helpers.py           # Helper functions
-│   │   ├── decorators.py        # Custom decorators
-│   │   ├── validators.py        # Input validators
-│   │   ├── exceptions.py        # Custom exceptions
-│   │   ├── errors.py            # Error handlers
-│   │   └── commands.py          # CLI commands
+│   │   ├── helpers.py            # Helper functions
+│   │   ├── decorators.py         # Custom decorators
+│   │   ├── validators.py         # Input validators
+│   │   ├── exceptions.py         # Custom exceptions
+│   │   ├── errors.py             # Error handlers
+│   │   └── commands.py           # CLI commands
 │   ├── templates/                # Jinja2 templates
 │   │   ├── base.html
 │   │   ├── home/
@@ -42,9 +42,9 @@ flask_base_project/
 │       │   └── main.css
 │       └── js/
 │           └── main.js
-├── config/                       # Configuration
+├── config/                      # Configuration
 │   └── __init__.py              # Config classes
-├── database/                     # Database utilities
+├── database/                    # Database utilities
 │   └── migrations/              # Flask-Migrate migrations
 ├── run.py                       # Application entry point
 ├── requirements.txt             # Python dependencies
